@@ -1,0 +1,90 @@
+date,city,event_type,crowd_size,severity
+2025-01-05,Hyderabad,Concert,520,Medium
+2025-01-15,Chennai,Conference,340,Low
+2025-01-22,Bangalore,Festival,1300,High
+2025-01-29,Mumbai,Sports,760,Medium
+2025-02-02,Delhi,Political Rally,1600,High
+2025-02-08,Hyderabad,Sports,820,Medium
+2025-02-15,Chennai,Festival,1150,High
+2025-02-22,Bangalore,Conference,290,Low
+2025-03-01,Mumbai,Concert,600,Medium
+2025-03-10,Delhi,Festival,1420,High
+2025-03-18,Hyderabad,Conference,310,Low
+2025-03-25,Chennai,Sports,890,Medium
+2025-04-02,Bangalore,Political Rally,1720,High
+2025-04-11,Mumbai,Festival,1320,High
+2025-04-19,Delhi,Concert,550,Medium
+2025-04-27,Hyderabad,Festival,1500,High
+2025-05-04,Chennai,Concert,610,Medium
+2025-05-12,Bangalore,Sports,930,Medium
+2025-05-20,Mumbai,Conference,280,Low
+2025-06-01,Delhi,Festival,1540,High
+2025-06-09,Hyderabad,Political Rally,1800,High
+2025-06-17,Chennai,Sports,950,Medium
+2025-06-25,Bangalore,Concert,620,Medium
+2025-07-03,Mumbai,Festival,1380,High
+2025-07-11,Delhi,Conference,330,Low
+2025-07-19,Hyderabad,Sports,870,Medium
+2025-07-27,Chennai,Festival,1220,High
+2025-08-05,Bangalore,Political Rally,1900,High
+2025-08-13,Mumbai,Concert,570,Medium
+2025-08-21,Delhi,Sports,880,Medium
+2025-08-29,Hyderabad,Conference,300,Low
+2025-09-06,Chennai,Festival,1410,High
+2025-09-14,Bangalore,Sports,960,Medium
+2025-09-22,Mumbai,Festival,1520,High
+2025-09-30,Delhi,Concert,610,Medium
+2025-10-08,Hyderabad,Festival,1610,High
+2025-10-16,Chennai,Conference,310,Low
+2025-10-24,Bangalore,Political Rally,1820,High
+2025-11-01,Mumbai,Sports,900,Medium
+2025-11-09,Delhi,Festival,1460,High
+2025-11-17,Hyderabad,Concert,630,Medium
+2025-11-25,Chennai,Festival,1180,High
+2025-12-03,Bangalore,Conference,350,Low
+2025-12-11,Mumbai,Political Rally,1750,High
+2025-12-19,Delhi,Sports,940,Medium
+2026-01-07,Hyderabad,Festival,1580,High
+2026-01-15,Chennai,Concert,650,Medium
+2026-01-23,Bangalore,Sports,980,Medium
+2026-01-31,Mumbai,Conference,360,Low
+2026-02-08,Delhi,Festival,1490,High
+2026-02-16,Hyderabad,Political Rally,1850,High
+2026-02-24,Chennai,Sports,970,Medium
+2026-03-04,Bangalore,Festival,1440,High
+2026-03-12,Mumbai,Concert,680,Medium
+2026-03-20,Delhi,Sports,960,Medium
+2026-03-28,Hyderabad,Conference,340,Low
+2026-04-05,Chennai,Festival,1500,High
+2026-04-13,Bangalore,Political Rally,1920,High
+2026-04-21,Mumbai,Sports,920,Medium
+2026-04-29,Delhi,Concert,700,Medium
+2026-05-07,Hyderabad,Festival,1630,High
+2026-05-15,Chennai,Conference,370,Low
+2026-05-23,Bangalore,Sports,990,Medium
+2026-05-31,Mumbai,Festival,1550,High
+2026-06-08,Delhi,Political Rally,1880,High
+2026-06-16,Hyderabad,Concert,720,Medium
+2026-06-24,Chennai,Sports,1000,Medium
+2026-07-02,Bangalore,Festival,1480,High
+2026-07-10,Mumbai,Conference,390,Low
+2026-07-18,Delhi,Sports,980,Medium
+2026-07-26,Hyderabad,Political Rally,1900,High
+2026-08-03,Chennai,Festival,1520,High
+2026-08-11,Bangalore,Concert,750,Medium
+2026-08-19,Mumbai,Sports,1020,Medium
+2026-08-27,Delhi,Conference,410,Low
+2026-09-04,Hyderabad,Festival,1650,High
+2026-09-12,Chennai,Sports,1010,Medium
+2026-09-20,Bangalore,Festival,1500,High
+2026-09-28,Mumbai,Political Rally,1820,High
+2026-10-06,Delhi,Concert,730,Medium
+2026-10-14,Hyderabad,Conference,420,Low
+2026-10-22,Chennai,Sports,1020,Medium
+2026-10-30,Bangalore,Festival,1520,High
+2026-11-07,Mumbai,Concert,760,Medium
+2026-11-15,Delhi,Sports,1030,Medium
+2026-11-23,Hyderabad,Political Rally,1950,High
+2026-12-01,Chennai,Festival,1580,High
+2026-12-09,Bangalore,Concert,780,Medium
+2026-12-17,Mumbai,Sports,1040,Medium
